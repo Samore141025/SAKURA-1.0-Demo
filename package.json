@@ -1,0 +1,26 @@
+
+{
+  "name": "sakura-ai-tutor",
+  "version": "1.0.0",
+  "description": "An elegant AI academic tutor powered by Gemini.",
+  "main": "index.html",
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "@google/genai": "^1.42.0",
+    "mermaid": "^10.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tailwindcss": "^3.3.0"
+  },
+  "keywords": [
+    "ai",
+    "tutor",
+    "gemini",
+    "education",
+    "react"
+  ],
+  "author": "Sakura Team",
+  "license": "MIT"
+}

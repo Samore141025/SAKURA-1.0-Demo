@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sakura AI Tutor | Professional Academic Companion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Plus Jakarta Sans', 'sans-serif'],
+              serif: ['Noto Serif JP', 'serif'],
+            },
+            colors: {
+              sakura: {
+                50: '#fff5f7',
+                100: '#fce4ec',
+                200: '#f8bbd0',
+                300: '#f48fb1',
+                400: '#f06292',
+                500: '#ec407a',
+                600: '#d81b60',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body { transition: background-color 0.3s ease; }
+      .font-sakura { font-family: 'Noto Serif JP', serif; }
+      .sakura-dot-grid { background-image: radial-gradient(#f48fb1 0.5px, transparent 0.5px); background-size: 24px 24px; }
+      .dark .sakura-dot-grid { background-image: radial-gradient(#ec407a22 0.5px, transparent 0.5px); }
+      
+      .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+      .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+      .custom-scrollbar::-webkit-scrollbar-thumb { background: #f48fb155; border-radius: 10px; }
+      .dark .custom-scrollbar::-webkit-scrollbar-thumb { background: #f48fb122; }
+
+      @keyframes falling-petals {
+        0% { transform: translateY(-10vh) translateX(0) rotate(0deg); opacity: 0; }
+        10% { opacity: 1; }
+        90% { opacity: 1; }
+        100% { transform: translateY(100vh) translateX(20vw) rotate(360deg); opacity: 0; }
+      }
+      .petal {
+        position: fixed;
+        top: -10%;
+        background-color: #ffb7c5;
+        border-radius: 150% 0 150% 0;
+        opacity: 0.3;
+        pointer-events: none;
+        z-index: 0;
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@^19.2.4",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+        "react/": "https://esm.sh/react@^19.2.4/",
+        "@google/genai": "https://esm.sh/@google/genai@^1.42.0"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 overflow-hidden font-sans">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

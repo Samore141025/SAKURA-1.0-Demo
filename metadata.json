@@ -1,0 +1,8 @@
+
+{
+  "name": "Sakura AI Tutor",
+  "description": "An intelligent, patient, and engaging AI tutoring agent specialized in analyzing any document and guiding learning step-by-step.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
